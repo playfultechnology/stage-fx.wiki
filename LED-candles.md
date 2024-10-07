@@ -7,7 +7,7 @@ They are activated via an infrared remote control, and I captured the following 
 | ON1 | 0x1009/0x1809 | Turn on, flickering | `IrSender.sendRC5(0x0, 0x9, <numberOfRepeats>);` |
 | ON2 | 0x1001/0x1801 | Turn on, solid | `IrSender.sendRC5(0x0, 0x1, <numberOfRepeats>);` |
 | - | 0x100A/0x180A | Dim brightness | `IrSender.sendRC5(0x0, 0xA, <numberOfRepeats>);` |
-| + | 0x100B/0x180B | Increase brightness | `IrSender.sendRC5(0xB, 0x9, <numberOfRepeats>);` |
-| SL | 0x100C/0x180C | Slow flicker speed | `IrSender.sendRC5(0xC, 0x9, <numberOfRepeats>);` |
-| FL | 0x1002/0x1802 | Fast flicker speed | `IrSender.sendRC5(0x2, 0x9, <numberOfRepeats>);` |
+| + | 0x100B/0x180B | Increase brightness | `IrSender.sendRC5(0x0, 0xB, <numberOfRepeats>);` |
+| SL | 0x100C/0x180C | Slow flicker speed | `IrSender.sendRC5(0x0, 0xC, <numberOfRepeats>);` |
+| FL | 0x1002/0x1802 | Fast flicker speed | `IrSender.sendRC5(0x0, 0x2, <numberOfRepeats>);` |
 | OFF | 0x1008/0x1808 | Turn off | `IrSender.sendRC5(0x0, 0x8, <numberOfRepeats>);` |
