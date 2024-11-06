@@ -1,3 +1,5 @@
+## LED Candles
+
 I bought a load of these remote control battery-powered LED candles: https://www.amazon.co.uk/dp/B07KJGZ3FN
 
 They are activated via an infrared remote control, and I captured the following control codes using the [Arduino-IRremote](https://github.com/Arduino-IRremote/Arduino-IRremote) library, running the following sketch:
@@ -46,4 +48,45 @@ Another batch I bought were a [different style](https://www.aliexpress.com/item/
 | FL | 0xE | Fast Flicker| `IrSender.sendNEC(0x0, 0xE, <numberOfRepeats>);` |
 | - | 0x10 | Dim | `IrSender.sendNEC(0x0, 0x10, <numberOfRepeats>);` |
 | + | 0x12 | Brighten | `IrSender.sendNEC(0x0, 0x12, <numberOfRepeats>);` |
+
+
+## Media Player
+
+I bought this HD Media player: https://www.aliexpress.com/item/1005005466364633.html
+
+Using the same code as with the candles, I decoded the signals from the IR remote as follows:
+
+| Key | Example Send Code |
+| --- | --- |
+| Power | IrSender.sendNEC(0x80, 0x51, <numberOfRepeats>); |
+| Mute | IrSender.sendNEC(0x80, 0x4D, <numberOfRepeats>); |
+| Red (Movie) | IrSender.sendNEC(0x80, 0x9, <numberOfRepeats>); |
+| Green ( Music) | IrSender.sendNEC(0x80, 0x11, <numberOfRepeats>); |
+| Yellow (Vol+) | IrSender.sendNEC(0x80, 0x54, <numberOfRepeats>); |
+| Blue (Vol-) | IrSender.sendNEC(0x80, 0x4F, <numberOfRepeats>); |
+| Home | IrSender.sendNEC(0x80, 0x56, <numberOfRepeats>); |
+| End | IrSender.sendNEC(0x80, 0xBD, <numberOfRepeats>); |
+| Fwd | IrSender.sendNEC(0x80, 0xBB, <numberOfRepeats>); |
+| Bck | IrSender.sendNEC(0x80, 0x4E, <numberOfRepeats>); |
+| MouseClick | IrSender.sendNEC(0x80, 0x53, <numberOfRepeats>); |
+| Return | IrSender.sendNEC(0x80, 0x1B, <numberOfRepeats>); |
+| Up | IrSender.sendNEC(0x80, 0x26, <numberOfRepeats>); |
+| Left | IrSender.sendNEC(0x80, 0x25, <numberOfRepeats>); |
+| Right | IrSender.sendNEC(0x80, 0x27, <numberOfRepeats>); |
+| Down | IrSender.sendNEC(0x80, 0x28, <numberOfRepeats>); |
+| OK | IrSender.sendNEC(0x80, 0xD, <numberOfRepeats>); |
+| Play | IrSender.sendNEC(0x80, 0x49, <numberOfRepeats>); |
+| Function | IrSender.sendNEC(0x80, 0x52, <numberOfRepeats>); |
+| 0 | IrSender.sendNEC(0x80, 0x30, <numberOfRepeats>); |
+| 1 | IrSender.sendNEC(0x80, 0x31, <numberOfRepeats>); |
+| 2 | IrSender.sendNEC(0x80, 0x32, <numberOfRepeats>); |
+| 3 | IrSender.sendNEC(0x80, 0x33, <numberOfRepeats>); |
+| 4 | IrSender.sendNEC(0x80, 0x34, <numberOfRepeats>); |
+| 5 | IrSender.sendNEC(0x80, 0x35, <numberOfRepeats>); |
+| 6 | IrSender.sendNEC(0x80, 0x36, <numberOfRepeats>); |
+| 7 | IrSender.sendNEC(0x80, 0x37, <numberOfRepeats>); |
+| 8 | IrSender.sendNEC(0x80, 0x38, <numberOfRepeats>); |
+| 9 | IrSender.sendNEC(0x80, 0x39, <numberOfRepeats>); |
+| 1/A/a | IrSender.sendNEC(0x80, 0x58, <numberOfRepeats>); | 
+| Del | IrSender.sendNEC(0x80, 0x44, <numberOfRepeats>); |
 
